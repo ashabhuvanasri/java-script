@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Eligibility Check</title>
+</head>
+<body>
+
+<h2>Government App Eligibility</h2>
+
+<input type="number" id="age" placeholder="Age"><br><br>
+<input type="number" id="salary" placeholder="Salary"><br><br>
+
+<button onclick="check()">Check</button>
+
+<h3 id="result"></h3>
+
+<script>
+function check() {
+    let age = Number(document.getElementById("age").value);
+    let salary = Number(document.getElementById("salary").value);
+
+    if (age >= 21 && salary <= 25000) {
+        result.innerHTML = "Eligible";
+    } else {
+        result.innerHTML = "Not Eligible";
+    }
+}
+</script>
+
+</body>
+</html>
